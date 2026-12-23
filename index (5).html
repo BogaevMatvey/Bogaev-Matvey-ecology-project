@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Экология глазами молодёжи — школьный экологический проект о загрязнении окружающей среды и способах её защиты.">
+<title>Экология глазами молодёжи</title>
+<style>
+:root{--green:#1e5631;--lime:#b7d77a;--ink:#17251c;--muted:#66736a;--paper:#f5f7f1;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+a{color:inherit}.top{position:absolute;top:0;left:0;right:0;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:22px 6%;color:white}
+.logo{font-weight:800;letter-spacing:.12em;font-size:14px}.logo span{color:var(--lime)}
+nav{display:flex;gap:22px;font-size:13px}nav a{text-decoration:none;opacity:.9}nav a:hover{color:var(--lime)}
+.hero{min-height:690px;display:flex;align-items:flex-end;padding:150px 8% 85px;color:white;background:linear-gradient(90deg,rgba(7,28,17,.82),rgba(7,28,17,.26)),url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=2200&q=85') center/cover}
+.hero-inner{max-width:850px}.eyebrow{text-transform:uppercase;letter-spacing:.22em;font-size:12px;color:var(--lime);font-weight:bold}.hero h1{font-size:clamp(48px,8vw,94px);line-height:.98;letter-spacing:-.055em;margin:22px 0}.hero p{font-size:18px;max-width:620px;color:#e3ebe3}.hero a.cta{display:inline-block;margin-top:22px;padding:14px 22px;background:var(--lime);color:#183321;text-decoration:none;font-weight:bold;border-radius:3px}
+section{padding:90px 8%}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:38px}.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.18em;color:#64804c;font-weight:bold}.section-head h2{font-size:clamp(32px,5vw,54px);letter-spacing:-.04em;line-height:1.05;margin:10px 0 0;max-width:700px}.intro{max-width:720px;color:var(--muted);font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#dce4d8;border:1px solid #dce4d8;margin-top:45px}.stat{background:#fff;padding:28px}.stat strong{display:block;font-size:32px;color:var(--green);line-height:1.2}.stat span{font-size:13px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.card{background:white;overflow:hidden}.card img{width:100%;height:245px;object-fit:cover;display:block}.card-body{padding:25px}.card h3{font-size:23px;margin:0 0 10px}.card p{color:var(--muted);margin:0}.number{color:#77965b;font-size:12px;font-weight:bold;letter-spacing:.12em}
+.dark{background:#15291d;color:white}.dark .intro{color:#c0cec2}.dark .kicker{color:var(--lime)}.dark .card{background:#203b2b}.dark .card p{color:#c2d0c4}.dark .card h3{color:white}
+.wide-image{height:390px;width:100%;object-fit:cover;margin:32px 0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.split img{width:100%;height:440px;object-fit:cover}.list{padding:0;list-style:none}.list li{padding:15px 0;border-bottom:1px solid #d8e0d5}.list b{color:var(--green)}
+.fact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.fact{background:#e8eee3;padding:26px;min-height:190px}.fact strong{display:block;font-size:34px;color:var(--green);margin-bottom:12px}
+.action{background:#e2eadb}.action-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.action-item{background:white;padding:25px}.action-item .symbol{font-size:30px}.action-item h3{margin:12px 0 5px}
+.sources{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.sources a{display:block;background:white;padding:18px;text-decoration:none;border-left:3px solid #8baa67}.sources a:hover{background:#edf3e8}
+footer{background:#102319;color:#dce7dc;padding:50px 8%}.author{font-size:20px;font-weight:bold;color:white;margin:10px 0}.small{font-size:12px;color:#9fb0a2}.back{display:inline-block;margin-top:20px;color:var(--lime)}
+@media(max-width:750px){nav{display:none}.hero{min-height:620px;padding-left:7%;padding-right:7%}section{padding:65px 7%}.cards,.split,.sources{grid-template-columns:1fr}.stats,.fact-grid,.action-grid{grid-template-columns:1fr}.section-head{display:block}.split img{height:300px}.wide-image{height:260px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="logo">ECO<span> / </span>МОЛОДЁЖЬ</div><nav><a href="#problem">Проблемы</a><a href="#health">Здоровье</a><a href="#solutions">Решения</a><a href="#facts">Факты</a></nav></header>
+<main>
+<div class="hero"><div class="hero-inner"><div class="eyebrow">Творческий экологический проект · 2026</div><h1>Экология<br>глазами молодёжи</h1><p>Планета — наш общий дом. Разбираемся, откуда берётся загрязнение, как оно влияет на жизнь и что каждый из нас может изменить.</p><a class="cta" href="#problem">Исследовать тему ↓</a></div></div>
+
+<section id="problem"><div class="section-head"><div><div class="kicker">01 / Что происходит</div><h2>Источники загрязнения окружающей среды</h2></div></div><p class="intro">Загрязнение возникает, когда в воздух, воду или почву попадают вещества и отходы в количествах, способных причинить вред природе и человеку. Его источники бывают промышленными, транспортными, сельскохозяйственными и бытовыми.</p>
+<div class="cards">
+<article class="card"><img src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1000&q=80" alt="Промышленное предприятие"><div class="card-body"><div class="number">ИСТОЧНИК 01</div><h3>Промышленность и энергетика</h3><p>При производстве материалов и сжигании топлива могут образовываться пыль, оксиды азота и серы, углекислый газ и другие выбросы. Системы очистки и переход на более чистые технологии помогают уменьшить воздействие.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1000&q=85" alt="Городской транспорт"><div class="card-body"><div class="number">ИСТОЧНИК 02</div><h3>Автомобильный транспорт</h3><p>Двигатели внутреннего сгорания выбрасывают загрязняющие вещества. Дополнительный вклад дают износ шин и тормозов, а также дорожная пыль. Общественный транспорт и безопасные веломаршруты снижают нагрузку.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&w=1000&q=80" alt="Раздельный сбор отходов"><div class="card-body"><div class="number">ИСТОЧНИК 03</div><h3>Бытовые отходы</h3><p>Неправильное обращение с мусором загрязняет почву и водоёмы. Пластик может долго сохраняться в окружающей среде и распадаться на мелкие частицы. Важны сокращение отходов, повторное использование и переработка.</p></div></article>
+<article class="card"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80" alt="Сельскохозяйственные поля"><div class="card-body"><div class="number">ИСТОЧНИК 04</div><h3>Сельское хозяйство</h3><p>Удобрения и средства защиты растений при неправильном применении могут попадать в водоёмы. Животноводство и обработка почвы также влияют на выбросы парниковых газов и состояние экосистем.</p></div></article>
+</div></section>
+
+<section class="dark" id="substances"><div class="kicker">02 / Что загрязняет</div><h2 style="font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.04em">Вредные вещества: невидимые угрозы</h2><p class="intro">Некоторые загрязнители невозможно увидеть или почувствовать. Их опасность зависит от концентрации, длительности воздействия и особенностей организма.</p>
+<div class="cards">
+<div class="card"><div class="card-body"><div class="number">ВОЗДУХ</div><h3>Мелкодисперсные частицы (PM₂.₅ и PM₁₀)</h3><p>Мелкая пыль и аэрозоли, образующиеся, например, при сжигании топлива, в промышленности и от дорожной пыли. Особенно мелкие частицы могут проникать глубоко в дыхательные пути.</p></div></div>
+<div class="card"><div class="card-body"><div class="number">ВОЗДУХ</div><h3>Оксиды азота и диоксид серы</h3><p>Газы, возникающие в том числе при сжигании топлива. Они раздражают дыхательные пути и участвуют в образовании вторичных загрязнителей и кислотных осадков.</p></div></div>
+<div class="card"><div class="card-body"><div class="number">ПОЧВА И ВОДА</div><h3>Тяжёлые металлы</h3><p>Свинец, ртуть и кадмий могут накапливаться в окружающей среде и попадать в пищевые цепи. Риск зависит от формы вещества и уровня воздействия.</p></div></div>
+<div class="card"><div class="card-body"><div class="number">ВОДА И ПОЧВА</div><h3>Пестициды и избыток питательных веществ</h3><p>Некоторые пестициды токсичны для живых организмов. Избыток азота и фосфора способствует бурному росту водорослей и ухудшению качества воды.</p></div></div>
+</div></section>
+
+<section id="health"><div class="split"><div><div class="kicker">03 / Человек и среда</div><h2 style="font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.04em">Как загрязнение влияет на организм?</h2><p class="intro">Качество окружающей среды тесно связано с общественным здоровьем. Загрязнённый воздух может усиливать симптомы астмы и повышать риск болезней сердца и лёгких. Загрязнённая вода и опасные химические вещества создают другие риски.</p><ul class="list"><li><b>Дыхательная система.</b> Раздражение дыхательных путей, обострение астмы, снижение качества дыхания.</li><li><b>Сердечно-сосудистая система.</b> Длительное воздействие загрязнённого воздуха связано с повышенным риском сердечно-сосудистых заболеваний.</li><li><b>Нервная система.</b> Некоторые вещества, например свинец и ртуть, способны негативно воздействовать на развитие и работу нервной системы.</li><li><b>Общее самочувствие.</b> Загрязнение среды может ухудшать качество жизни и создавать дополнительную нагрузку на здоровье.</li></ul></div><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1100&q=85" alt="Чистая природная среда"></div></section>
+
+<section class="action" id="solutions"><div class="kicker">04 / Действовать вместе</div><h2 style="font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.04em">Экологические меры и решения</h2><p class="intro">Экологические проблемы требуют системных решений: от государственных стандартов и модернизации предприятий до ежедневных привычек каждого человека.</p><div class="action-grid">
+<div class="action-item"><div class="symbol">♻️</div><h3>Сокращать отходы</h3><p>Выбирать многоразовые вещи, сортировать отходы там, где доступна переработка, не оставлять мусор на природе.</p></div>
+<div class="action-item"><div class="symbol">🌳</div><h3>Беречь зелёные зоны</h3><p>Сохранять леса, парки и городские деревья, участвовать в посадках и уходе за растениями.</p></div>
+<div class="action-item"><div class="symbol">🚲</div><h3>Выбирать экологичный транспорт</h3><p>По возможности ходить пешком, ездить на велосипеде или пользоваться общественным транспортом.</p></div>
+<div class="action-item"><div class="symbol">☀️</div><h3>Чистая энергетика</h3><p>Развивать солнечную, ветровую и другие низкоуглеродные источники энергии.</p></div>
+<div class="action-item"><div class="symbol">💧</div><h3>Экономить воду</h3><p>Не загрязнять водоёмы, устранять протечки и разумно использовать воду в быту и хозяйстве.</p></div>
+<div class="action-item"><div class="symbol">📣</div><h3>Экопросвещение</h3><p>Обсуждать экологические вопросы, проверять факты и поддерживать полезные инициативы в школе и городе.</p></div>
+</div></section>
+
+<section><div class="kicker">05 / Наш регион и страна</div><h2 style="font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.04em">Экология Казахстана</h2><div class="split" style="margin-top:35px"><div><p class="intro">Для Казахстана важны вопросы качества воздуха в крупных городах, рационального использования водных ресурсов, состояния почв, промышленных территорий и сохранения биоразнообразия.</p><ul class="list"><li><b>Города.</b> На качество воздуха влияют транспорт, отопление, промышленность и погодные условия.</li><li><b>Водные ресурсы.</b> Реки, озёра и трансграничные водные системы нуждаются в ответственном управлении и защите от загрязнения.</li><li><b>Степи и природные территории.</b> Важны сохранение местообитаний, борьба с деградацией земель и ответственное использование пастбищ.</li><li><b>Молодёжь.</b> Школьные инициативы, волонтёрство и экологическое просвещение помогают формировать ответственное отношение к природе.</li></ul></div><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100&q=85" alt="Природный ландшафт"></div></section>
+
+<section id="facts"><div class="kicker">06 / Удивительная планета</div><h2 style="font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.04em">Интересные факты</h2><div class="fact-grid" style="margin-top:35px">
+<div class="fact"><strong>01</strong>Океан поглощает значительную часть избыточного тепла, накапливающегося в климатической системе Земли.</div>
+<div class="fact"><strong>02</strong>Микропластик обнаруживают в самых разных природных средах — от морской воды до почв.</div>
+<div class="fact"><strong>03</strong>Леса помогают хранить углерод, поддерживают круговорот воды и служат домом для множества видов.</div>
+<div class="fact"><strong>04</strong>Загрязнение воздуха не всегда заметно: некоторые опасные загрязнители не имеют выраженного запаха.</div>
+<div class="fact"><strong>05</strong>Потеря биоразнообразия ослабляет устойчивость экосистем к изменениям и природным стрессам.</div>
+<div class="fact"><strong>06</strong>Экологический результат складывается из решений людей, бизнеса и государства — вклад важен на каждом уровне.</div>
+</div></section>
+
+<section class="dark"><div class="kicker">Вместо заключения</div><h2 style="font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.04em">Будущее начинается с отношения к природе сегодня</h2><p class="intro">Экология — это не только наука о природе, но и вопрос качества нашей жизни. Чистый воздух, безопасная вода, плодородная почва и сохранение живых организмов зависят от решений, которые принимаются каждый день. Молодёжь может быть не просто наблюдателем, а участником положительных изменений.</p><img class="wide-image" src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1800&q=85" alt="Туман над зелёными горами"></section>
+
+<section><div class="kicker">Источники и дополнительное чтение</div><h2 style="font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-.04em">Проверяйте информацию по надёжным источникам</h2><p class="intro">Материалы проекта подготовлены в образовательных целях. Для углублённого изучения темы используйте публикации международных организаций и научные материалы.</p><div class="sources">
+<a href="https://www.who.int/health-topics/air-pollution" target="_blank" rel="noopener">Всемирная организация здравоохранения — загрязнение воздуха ↗</a>
+<a href="https://www.unep.org/" target="_blank" rel="noopener">Программа ООН по окружающей среде (ЮНЕП) ↗</a>
+<a href="https://www.ipcc.ch/" target="_blank" rel="noopener">Межправительственная группа экспертов по изменению климата ↗</a>
+<a href="https://www.worldbank.org/en/topic/environment" target="_blank" rel="noopener">Всемирный банк — окружающая среда ↗</a>
+<a href="https://www.gov.kz/memleket/entities/ecogeo?lang=ru" target="_blank" rel="noopener">Министерство экологии и природных ресурсов Республики Казахстан ↗</a>
+<a href="https://www.un.org/ru/climatechange" target="_blank" rel="noopener">Организация Объединённых Наций — климат ↗</a>
+</div></section>
+</main>
+<footer><div class="logo">ECO<span> / </span>МОЛОДЁЖЬ</div><div class="author">Сделал ученик 11 «Б» класса Богаев Матвей</div><p class="small">Творческий проект «Экология глазами молодёжи» · Информация представлена в образовательных целях.</p><a class="back" href="#">↑ Вернуться наверх</a></footer>
+</body></html>
